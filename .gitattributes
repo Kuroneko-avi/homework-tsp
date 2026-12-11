@@ -1,0 +1,7 @@
+# Stable checkout bytes on Linux and Windows; PowerShell accepts LF scripts.
+* text=auto eol=lf
+*.exe binary
+*.pt binary
+*.png binary
+*.zip binary
+bin/tsp_lkh binary

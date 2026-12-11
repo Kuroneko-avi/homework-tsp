@@ -1,0 +1,38 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rebuildable native/compiler artifacts; bin/ is intentionally versioned
+/build/
+/dist/
+**/OBJ/
+*.o
+*.obj
+*.pdb
+*.ilk
+*.tmp
+
+# Local datasets, submissions and runtime state
+/data/
+/results/
+/work/
+*.jsonl.work/
+/environment_check.json
+
+# Credentials and editor/system state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

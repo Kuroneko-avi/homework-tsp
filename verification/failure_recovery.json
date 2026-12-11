@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "case": "neural_checkpoint_failure_preserves_native_search",
+  "summary": {
+    "name": "instance_1",
+    "nodes": 120,
+    "budget_seconds": 6.0,
+    "reserve_seconds": 0.6,
+    "device_requested": "cpu",
+    "neural": true,
+    "seed": 20261211,
+    "job": "dc5b28c96b2d4bf184d1920284ca75d5",
+    "objective": "sum of original-coordinate float64 Euclidean distances",
+    "integer_distance_scale": 7146936.109248919,
+    "per_tour_rounding_error_bound": 8.395205873234743e-06,
+    "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+    "gpu_memory_fraction": 0.7,
+    "neural_mode": "both",
+    "wall_seconds": 5.407674818998203,
+    "best_length": 8.698398869209429,
+    "errors": [
+      "neural worker exited 2; LKH continued"
+    ],
+    "native_launches": 1,
+    "native_edges_imported": 0,
+    "native_proposals_merged": 0,
+    "native_merge_improvements": 0,
+    "stopped_before_budget": true
+  }
+}

@@ -1,0 +1,11 @@
+{"event": "device_ready", "wall_time": 1796999272.6170907, "device": "cpu", "torch": "2.14.1+cpu", "cuda": null}
+{"event": "candidates_sent", "wall_time": 1796999272.6819186, "edges": 320}
+{"event": "proposal_sent", "wall_time": 1796999274.2255275, "seq": 1, "base_incumbent_seq": 3, "predicted_gain": -0.0005285720847025138, "diversification": true}
+{"event": "proposal_sent", "wall_time": 1796999274.4689498, "seq": 2, "base_incumbent_seq": 3, "predicted_gain": 0.0005285720847025069, "diversification": false}
+{"event": "proposal_sent", "wall_time": 1796999275.8509007, "seq": 3, "base_incumbent_seq": 3, "predicted_gain": -0.0005285720847025138, "diversification": true}
+{"event": "proposal_sent", "wall_time": 1796999276.745887, "seq": 4, "base_incumbent_seq": 3, "predicted_gain": 0.0005285720847025069, "diversification": false}
+{"event": "proposal_sent", "wall_time": 1796999277.4772916, "seq": 5, "base_incumbent_seq": 3, "predicted_gain": -0.0013781722709568373, "diversification": true}
+{"event": "proposal_sent", "wall_time": 1796999277.5589223, "seq": 6, "base_incumbent_seq": 3, "predicted_gain": 0.0013781722709568442, "diversification": false}
+{"event": "proposal_sent", "wall_time": 1796999279.1024535, "seq": 7, "base_incumbent_seq": 3, "predicted_gain": -0.0005285720847025138, "diversification": true}
+{"event": "proposal_sent", "wall_time": 1796999279.347547, "seq": 8, "base_incumbent_seq": 3, "predicted_gain": 0.0005285720847025069, "diversification": false}
+{"event": "finished", "wall_time": 1796999279.9152765, "cycles": 89, "proposals": 8}

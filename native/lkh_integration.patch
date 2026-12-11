@@ -1,0 +1,131 @@
+--- outputs/tsp_ultra_scale/third_party/LKH3/SRC/FindTour.c	2026-10-28 14:52:18.515977672 +0800
++++ outputs/tsp_pk_portable/native/LKH3/SRC/FindTour.c	2026-12-11 22:17:45.851209666 +0800
+@@ -1,4 +1,5 @@
+ #include "LKH.h"
++#include "pk_bridge.h"
+ 
+ /*
+  * After the candidate set has been created the FindTour function is called
+@@ -49,7 +50,7 @@
+         CurrentPenalty = BetterPenalty = Penalty ? Penalty() : 0;
+     }
+     for (Trial = 1; Trial <= MaxTrials; Trial++) {
+-        if (GetTime() - StartTime >= TimeLimit) {
++        if (PKExpired()) {
+             if (TraceLevel >= 1)
+                 printff("*** Time limit exceeded ***\n");
+             break;
+@@ -64,7 +65,10 @@
+         if ((ProblemType == SOP || ProblemType == M1_PDTSP) &&
+             (InitialTourAlgorithm != SOP_ALG || Trial > 1))
+             SOP_RepairTour();
++        PKCandidates();
+         Cost = LinKernighan();
++        PKPublish("lkh_trial");
++        Cost = PKMergeProposal(Cost);
+         if (FirstNode->BestSuc && !TSPTW_Makespan) {
+             /* Merge tour with current best tour */
+             t = FirstNode;
+@@ -79,6 +83,7 @@
+             NodeSet[Dimension].Next = &NodeSet[1];
+             Cost = MergeWithTour();
+         }
++        PKPublish("lkh_merged");
+         if (CurrentPenalty < BetterPenalty ||
+             (CurrentPenalty == BetterPenalty && Cost < BetterCost)) {
+             if (TraceLevel >= 1) {
+
+--- outputs/tsp_ultra_scale/third_party/LKH3/SRC/LinKernighan.c	2026-10-28 14:52:18.517977788 +0800
++++ outputs/tsp_pk_portable/native/LKH3/SRC/LinKernighan.c	2026-12-11 22:17:45.851209666 +0800
+@@ -1,5 +1,6 @@
+ #include "Segment.h"
+ #include "LKH.h"
++#include "pk_bridge.h"
+ #include "Hashing.h"
+ #include "Sequence.h"
+ #include "BIT.h"
+@@ -105,6 +106,7 @@
+     do {
+         /* Choose t1 as the first "active" node */
+         while ((t1 = RemoveFirstActive())) {
++            if (PKExpired()) goto End_LinKernighan;
+             /* t1 is now "passive" */
+             SUCt1 = SUC(t1);
+             if ((TraceLevel >= 3 || (TraceLevel == 2 && Trial == 1)) &&
+
+--- outputs/tsp_ultra_scale/third_party/LKH3/SRC/LKHmain.c	2026-10-28 14:52:18.517977788 +0800
++++ outputs/tsp_pk_portable/native/LKH3/SRC/LKHmain.c	2026-12-11 22:25:57.439797854 +0800
+@@ -1,4 +1,5 @@
+ #include "LKH.h"
++#include "pk_bridge.h"
+ #include "Genetic.h"
+ #include "BIT.h"
+ 
+@@ -18,7 +19,8 @@
+         ParameterFileName = argv[1];
+     ReadParameters();
+     StartTime = LastTime = GetTime();
+-    MaxMatrixDimension = 20000;
++    PKInit();
++    MaxMatrixDimension = 2000;
+     MergeWithTour = Recombination == IPT ? MergeWithTourIPT :
+         MergeWithTourGPX2;
+     ReadProblem();
+@@ -63,6 +65,7 @@
+         BestPenalty = CurrentPenalty = Penalty ? Penalty() : 0;
+         WriteTour(OutputTourFileName, BestTour, BestCost);
+         WriteTour(TourFileName, BestTour, BestCost);
++        PKPublish("lkh_ascent");
+         Runs = 0;
+     }
+ 
+
+--- outputs/tsp_ultra_scale/third_party/LKH3/SRC/GetTime.c	2026-10-28 14:52:18.516977730 +0800
++++ outputs/tsp_pk_portable/native/LKH3/SRC/GetTime.c	2026-12-11 22:17:45.832202698 +0800
+@@ -1,37 +1,14 @@
+-#define HAVE_GETRUSAGE
+-/* Undefine if you don't have the getrusage function */
+-/* #undef HAVE_GETRUSAGE */
+-
+-/*
+- * The GetTime function is used to measure execution time.
+- *
+- * The function is called before and after the code to be 
+- * measured. The difference between the second and the
+- * first call gives the number of seconds spent in executing
+- * the code.
+- *
+- * If the system call getrusage() is supported, the difference 
+- * gives the user time used; otherwise, the accounted real time.
+- */
+-
+-#ifdef HAVE_GETRUSAGE
+-#include <sys/time.h>
+-#include <sys/resource.h>
+-
+-double GetTime()
+-{
+-    struct rusage ru;
+-    getrusage(RUSAGE_SELF, &ru);
+-    return ru.ru_utime.tv_sec + ru.ru_utime.tv_usec / 1000000.0;
++/* Cross-platform monotonic wall clock, deliberately not process CPU time. */
++#ifdef _WIN32
++#include <windows.h>
++double GetTime(void) {
++    LARGE_INTEGER t,f; QueryPerformanceCounter(&t);QueryPerformanceFrequency(&f);
++    return (double)t.QuadPart/(double)f.QuadPart;
+ }
+-
+ #else
+-
+ #include <time.h>
+-
+-double GetTime()
+-{
+-    return (double) clock() / CLOCKS_PER_SEC;
++double GetTime(void) {
++    struct timespec t;clock_gettime(CLOCK_MONOTONIC,&t);
++    return (double)t.tv_sec+(double)t.tv_nsec*1e-9;
+ }
+-
+ #endif

@@ -1,0 +1,7 @@
+{
+  "source": "shoraaa/NeuFACO",
+  "upstream_commit": "1e3b2ecd87d030a7d8f146363a80040b92719acc",
+  "checkpoint_origin": "local PPO training on 2000 random TSP200 instances in earlier experiment; no new training in this integration task",
+  "checkpoint_sha256": "74ebf366270a6b2f685fe2629e5275c46d2fff18626065538fb08d0e61f55eaa",
+  "network": "12-layer 32-dim GNN, same checkpoint keys; pure PyTorch replacement for PyG operations"
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "nodes": 10000,
+  "valid_permutation": true,
+  "float64_raw_length": 71.68333315604093,
+  "matches_saved": true,
+  "no_reference_used": true
+}

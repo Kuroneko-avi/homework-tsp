@@ -1,0 +1,16 @@
+{"event":"bridge_started","seq":0,"count":0,"trial":0,"run":0,"seconds":0.000034894}
+{"event":"lkh_trial","seq":1,"count":160,"trial":1,"run":1,"seconds":0.062740265}
+{"event":"lkh_trial","seq":2,"count":160,"trial":3,"run":1,"seconds":0.074729061}
+{"event":"lkh_trial","seq":3,"count":160,"trial":34,"run":1,"seconds":0.150090875}
+{"event":"lkh_trial","seq":4,"count":160,"trial":36,"run":1,"seconds":0.158115649}
+{"event":"lkh_trial","seq":5,"count":160,"trial":41,"run":1,"seconds":0.170853331}
+{"event":"lkh_trial","seq":6,"count":160,"trial":141,"run":1,"seconds":0.506844395}
+{"event":"accepted_edges","seq":1,"count":100,"trial":302,"run":1,"seconds":0.979963390}
+{"event":"merged_proposal","seq":1,"count":0,"trial":622,"run":1,"seconds":2.524336871}
+{"event":"merged_proposal","seq":2,"count":0,"trial":676,"run":1,"seconds":2.770162708}
+{"event":"merged_proposal","seq":3,"count":0,"trial":970,"run":1,"seconds":4.151130507}
+{"event":"merged_proposal","seq":4,"count":0,"trial":1178,"run":1,"seconds":5.053435897}
+{"event":"merged_proposal","seq":5,"count":0,"trial":1336,"run":1,"seconds":5.774272398}
+{"event":"merged_proposal","seq":6,"count":0,"trial":1369,"run":1,"seconds":5.861087754}
+{"event":"merged_proposal","seq":7,"count":1,"trial":1747,"run":1,"seconds":7.399718408}
+{"event":"merged_proposal","seq":8,"count":0,"trial":1805,"run":1,"seconds":7.657611067}

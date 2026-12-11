@@ -1,0 +1,23 @@
+{
+  "name": "synthetic_10000",
+  "nodes": 10000,
+  "budget_seconds": 35.0,
+  "reserve_seconds": 2.0,
+  "device_requested": "cpu",
+  "neural": true,
+  "seed": 20261211,
+  "job": "686192de4a8a47e588d0a616d4645b4a",
+  "objective": "sum of original-coordinate float64 Euclidean distances",
+  "integer_distance_scale": 7074324.474913766,
+  "per_tour_rounding_error_bound": 0.0007067812648020995,
+  "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+  "gpu_memory_fraction": 0.7,
+  "wall_seconds": 33.36718231499253,
+  "best_length": 71.68333315604093,
+  "errors": [],
+  "native_launches": 1,
+  "native_edges_imported": 4109,
+  "native_proposals_merged": 14,
+  "native_merge_improvements": 9,
+  "stopped_before_budget": true
+}

@@ -1,0 +1,10 @@
+test_all_instances_streamed_before_search_and_one_total_budget (test_batch.BatchTests) ... ok
+test_nonfinite_rejected (test_core.InputTests) ... ok
+test_reference_route_is_ignored (test_core.InputTests) ... ok
+test_atomic_complete_versioned_tour (test_core.ProtocolTests) ... ok
+test_edges_bounds (test_core.ProtocolTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.706s
+
+OK

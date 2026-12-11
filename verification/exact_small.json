@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "seed": 7,
+      "coordinate_scale": 1,
+      "nodes": 8,
+      "exact": 2.638529599165837,
+      "result": 2.638529599165837,
+      "passed": true
+    },
+    {
+      "seed": 19,
+      "coordinate_scale": 0.01,
+      "nodes": 8,
+      "exact": 0.024845091444587474,
+      "result": 0.024845091444587474,
+      "passed": true
+    },
+    {
+      "seed": 28,
+      "coordinate_scale": 10000,
+      "nodes": 8,
+      "exact": 29203.63485672044,
+      "result": 29203.63485672044,
+      "passed": true
+    }
+  ]
+}

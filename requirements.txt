@@ -1,0 +1,3 @@
+numpy>=2.1,<3
+scipy>=1.14.1,<2
+# Install torch separately for CPU or CUDA. No torchvision/PyG/torch-scatter needed.

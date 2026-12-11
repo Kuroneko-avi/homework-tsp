@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "tsp-pk-portable"
+version = "0.1.0"
+description = "Asynchronous trained neural candidates and native LKH for TSP"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.10", "torch>=2.7"]
+[tool.setuptools.packages.find]
+include = ["tsp_pk*"]
