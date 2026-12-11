@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "nodes": 128,
+  "edges_per_node": 20,
+  "max_abs_error": 0.0,
+  "scope": "CPU inference matches original PyG model on seeded synthetic graph; not a CUDA validation"
+}

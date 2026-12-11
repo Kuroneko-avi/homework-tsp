@@ -1,0 +1,16 @@
+{
+  "linux_build": "GCC 11 CMake release, run tested",
+  "windows_build": "MinGW GCC 10 cross compile x86_64, compile/link passed",
+  "windows_runtime_tested": false,
+  "msvc_build_tested": false,
+  "windows_imported_dlls": [
+    "KERNEL32.dll",
+    "msvcrt.dll"
+  ],
+  "binaries": {
+    "tsp_lkh": "b7e46c515551d522fa9906f5695904ff5249bf1260811738879cbe186b0e0b58",
+    "tsp_lkh.exe": "46bf9dbb2149692171019b21d75cdb6d3badf56b12e0cacb216a23d6dcab44ed"
+  },
+  "target_cuda_runtime_tested": false,
+  "python313_target_tested": false
+}

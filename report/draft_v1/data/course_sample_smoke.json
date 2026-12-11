@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "covered": 6,
+  "instances": 6,
+  "invalid_line_numbers": [],
+  "results": [
+    {
+      "instance_id": 1,
+      "nodes": 30,
+      "length": 4.7368850516087395,
+      "reference_length": 4.7368850516087395,
+      "gap_to_supplied_reference_percent": 0.0
+    },
+    {
+      "instance_id": 2,
+      "nodes": 80,
+      "length": 3.9668631615143473,
+      "reference_length": 3.986866009434732,
+      "gap_to_supplied_reference_percent": -0.5017185898158916
+    },
+    {
+      "instance_id": 3,
+      "nodes": 200,
+      "length": 5.402426226683486,
+      "reference_length": 5.423505399313635,
+      "gap_to_supplied_reference_percent": -0.3886632551857727
+    },
+    {
+      "instance_id": 4,
+      "nodes": 600,
+      "length": 20.313485672506168,
+      "reference_length": 20.512704569094662,
+      "gap_to_supplied_reference_percent": -0.9711976103270459
+    },
+    {
+      "instance_id": 5,
+      "nodes": 1500,
+      "length": 24.704224622549035,
+      "reference_length": 25.14936136504933,
+      "gap_to_supplied_reference_percent": -1.7699723505461007
+    },
+    {
+      "instance_id": 6,
+      "nodes": 3000,
+      "length": 14.685741105627422,
+      "reference_length": 15.074786865235222,
+      "gap_to_supplied_reference_percent": -2.5807712114656822
+    }
+  ],
+  "scope": "format, Hamiltonian validity and raw floating distance; no timing enforcement; supplied reference optimality not independently proven"
+}

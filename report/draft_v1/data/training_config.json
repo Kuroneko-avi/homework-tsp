@@ -1,0 +1,19 @@
+{
+  "epochs": 5,
+  "steps": 20,
+  "batch": 20,
+  "ants": 64,
+  "nodes": 200,
+  "name": "neufaco",
+  "seed": 1234,
+  "data_seed": 101234,
+  "lr": 0.001,
+  "clip": 0.2,
+  "ppo_epochs": 4,
+  "value_coeff": 0.5,
+  "entropy_coeff": 0.01,
+  "shared_energy_norm": true,
+  "validation_instances": 16,
+  "upstream_function": "NeuFACO/tsp/train_ppo.py::train_instance",
+  "architecture": "official 12-layer GNN, width 32"
+}

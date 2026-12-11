@@ -1,0 +1,8 @@
+{
+  "seconds": 1039.8237977310782,
+  "optimizer_steps": 8000,
+  "train_instances": 2000,
+  "initial_validation": 27.697983026504517,
+  "best_validation": 12.424241781234741,
+  "state_l2_change": 1717.6149290319004
+}

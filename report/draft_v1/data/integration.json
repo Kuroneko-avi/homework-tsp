@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "case": "native_safe_boundary_ipc_unicode_path",
+      "passed": true,
+      "summary": {
+        "name": "instance_1",
+        "nodes": 160,
+        "budget_seconds": 6.0,
+        "reserve_seconds": 0.6,
+        "device_requested": "auto",
+        "neural": false,
+        "seed": 20261211,
+        "job": "c2bade7e6c1741b5bd73b6801a2bd637",
+        "objective": "sum of original-coordinate float64 Euclidean distances",
+        "integer_distance_scale": 7196148.846823207,
+        "per_tour_rounding_error_bound": 1.1117057429310484e-05,
+        "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+        "gpu_memory_fraction": 0.7,
+        "neural_mode": "both",
+        "wall_seconds": 5.40362810100487,
+        "best_length": 9.792452592089045,
+        "errors": [],
+        "native_launches": 1,
+        "native_edges_imported": 306,
+        "native_proposals_merged": 2,
+        "native_merge_improvements": 0,
+        "stopped_before_budget": true
+      },
+      "accepted_sequences": [
+        1,
+        3
+      ]
+    },
+    {
+      "case": "real_checkpoint_asynchronous_neural",
+      "passed": true,
+      "summary": {
+        "name": "instance_1",
+        "nodes": 160,
+        "budget_seconds": 9.0,
+        "reserve_seconds": 0.8,
+        "device_requested": "cpu",
+        "neural": true,
+        "seed": 20261211,
+        "job": "167b57b5ea3e47fda21695b035a0e993",
+        "objective": "sum of original-coordinate float64 Euclidean distances",
+        "integer_distance_scale": 7196148.846823207,
+        "per_tour_rounding_error_bound": 1.1117057429310484e-05,
+        "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+        "gpu_memory_fraction": 0.7,
+        "neural_mode": "both",
+        "wall_seconds": 8.55064152200066,
+        "best_length": 9.792452592089045,
+        "errors": [],
+        "native_launches": 1,
+        "native_edges_imported": 100,
+        "native_proposals_merged": 8,
+        "native_merge_improvements": 1,
+        "stopped_before_budget": true
+      }
+    }
+  ]
+}

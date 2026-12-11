@@ -93,3 +93,9 @@ LKH 来自 c4v4/LKH3，学术和非商业用途限制及原作者权利声明保
 ```
 
 [教师课题六示例说明原文](docs/TEACHER_TOPIC6_README.md) · [示例数据检查](verification/sample_data_inspection.json) · [35秒联调检查](verification/course_sample_smoke.json)
+
+## 课程报告初稿
+
+[Word 初稿](report/draft_v1/课题六课程报告_初稿_v1.docx)与[Markdown 正文](report/draft_v1/report.md)已整理，正文约1.13万汉字，含6张图、5张表、原生公式和12条脚注。内容覆盖相关论文、数据预处理、PPO训练、异步LKH集成、Windows迁移、已有实测与后续消融计划。
+
+图表由已保存实验记录生成。历史每实例600秒整数距离实验与正式整批600秒浮点评测单独说明；目标Windows GPU成绩、成员信息与贡献仍待补齐。[报告说明及重建方式](report/draft_v1/README.md)列出了图表来源和修改入口。

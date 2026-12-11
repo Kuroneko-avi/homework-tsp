@@ -1,0 +1,18 @@
+{
+  "base_code_commit": "1562cc9f6fae95e6b224342fb84194c3c99f647e",
+  "files": {
+    "builds.json": "70ea04a6fef881cf81d163f1bc518a4b216269f5a4b4e8da4f5df6a8781ddcbf",
+    "course_batch_summary.json": "8089d843e2907a1fac90dad96da779cf10852f1fee58467c18d6f988edc65f71",
+    "course_sample_smoke.json": "34395f968a3978ba1b14f870a3a79b25850556b78626a5e65cb1733c5d2717eb",
+    "historical_analysis.json": "ca14af8ce6cd404f058239743e4b6aad05c558e6a8017e24f8e2882222cd0bd7",
+    "historical_runs.json": "ca60067a6df3a4377c69f46a2fcb2f271028de9b07ec3a1d9ae5c2072f3b1708",
+    "integration.json": "5faaf73dad46565f8315d5ff0ce77869e215ccc467e133d70a8c02ac92dc2196",
+    "model_equivalence.json": "55194bb4add08307f498dadb0b02b236dff27a030de8332aa352114a2930f43f",
+    "sample_data_inspection.json": "9b1c53b456beef03c8a583d5b606cef6ffe555fd13f634315a49d792186496ee",
+    "stress10000_summary.json": "3c1990f7c5eb326f6b2bb45799bf18ae3fbe7ab59956829ecc0435c5d79d94dd",
+    "training_config.json": "d7be210ab4dd7fac80f4a1de39c2ba0644ade29e1210f3f7e55767d351ad34bb",
+    "training_script.py": "869bcd8f8de9910254aa3f5cc3424895f811f1055b9635a113fdae4b857a0fb9",
+    "training_summary.json": "ccf6656516b126c6c16c54d99b3e6950658aab947217eb3f44c49ee46d24e48c",
+    "training_validation.json": "2f25f3d9e3afa8594a577e4328768882460e57b5eb05716883f6a4ec677f5a62"
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "total_budget_seconds": 35.0,
+  "wall_seconds": 34.115151297999546,
+  "instances": 6,
+  "covered_instances": 6,
+  "submission_lines": 58,
+  "best_lengths": [
+    4.7368850516087395,
+    3.9668631615143473,
+    5.402426226683486,
+    20.313485672506168,
+    24.704224622549035,
+    14.685741105627422
+  ],
+  "scheduler": "ascending size; remaining-budget allocation proportional to sqrt(n), unfinished input fallback already submitted; not performance tuned",
+  "events": [
+    {
+      "instance_id": 1,
+      "seconds": 0.014791686000535265,
+      "length": 7.727419080317204,
+      "source": "batch_fallback"
+    },
+    {
+      "instance_id": 2,
+      "seconds": 0.01512647898925934,
+      "length": 7.356088418166031,
+      "source": "batch_fallback"
+    },
+    {
+      "instance_id": 3,
+      "seconds": 0.01591574799385853,
+      "length": 10.55360573914623,
+      "source": "batch_fallback"
+    },
+    {
+      "instance_id": 4,
+      "seconds": 0.018158703998778947,
+      "length": 37.478679218972,
+      "source": "batch_fallback"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 0.023602525994647294,
+      "length": 48.6826241090607,
+      "source": "batch_fallback"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 0.034601711988216266,
+      "length": 27.690328585468198,
+      "source": "batch_fallback"
+    },
+    {
+      "instance_id": 1,
+      "seconds": 0.10937457099498715,
+      "length": 4.7368850516087395,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 2,
+      "seconds": 1.319647165000788,
+      "length": 3.9668631615143473,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 3,
+      "seconds": 3.361242321989266,
+      "length": 5.402426226683486,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 4,
+      "seconds": 6.725368562998483,
+      "length": 20.317321408070907,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 4,
+      "seconds": 6.853953708996414,
+      "length": 20.313485672506168,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 12.993258541988325,
+      "length": 24.771190078246917,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 13.1476041769929,
+      "length": 24.75264462154934,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 13.556958602988743,
+      "length": 24.747644318879754,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 13.741453468988766,
+      "length": 24.7472326121835,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 13.822799100991688,
+      "length": 24.73650515730748,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 14.105666720992303,
+      "length": 24.721748044551937,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 14.51863981698989,
+      "length": 24.716686617991535,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 15.671300019996124,
+      "length": 24.704278807316996,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 5,
+      "seconds": 16.157840329993633,
+      "length": 24.704224622549035,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 22.46769247899647,
+      "length": 27.578643439600782,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 22.54905185199459,
+      "length": 27.53467959683527,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 22.629844006994972,
+      "length": 27.46942977415586,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 22.710691890999442,
+      "length": 27.37765939670707,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 22.816932570000063,
+      "length": 27.293310758173323,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 22.897616388989263,
+      "length": 27.2464347546467,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 22.978339859997504,
+      "length": 27.203917692561056,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.059100581987877,
+      "length": 27.156209895237872,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.14009873098985,
+      "length": 27.104408634820455,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.221155161998468,
+      "length": 27.058736818696683,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.327334754998446,
+      "length": 27.01772016933435,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.408591100000194,
+      "length": 26.979860000140473,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.49320961399644,
+      "length": 26.885515160636814,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.5741507789935,
+      "length": 26.851187417213595,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.655488641001284,
+      "length": 26.81062487019195,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.737404769999557,
+      "length": 26.73791179652389,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.818945448991144,
+      "length": 26.699681216267926,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 23.899407500997768,
+      "length": 26.453090111608017,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.00574219498958,
+      "length": 26.426320947384617,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.08854546499788,
+      "length": 26.379213305245276,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.169539779992192,
+      "length": 26.32394125733954,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.250496137989103,
+      "length": 26.29551912633728,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.331399990987848,
+      "length": 26.226233192132067,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.413099094992504,
+      "length": 26.192363025758855,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.49495200299134,
+      "length": 26.160107898844153,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.601120542996796,
+      "length": 26.131794295934075,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.68238166399533,
+      "length": 26.106164494268736,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.76492908099317,
+      "length": 26.062961457839027,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.849333938997006,
+      "length": 26.02869366248529,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 24.93154612199578,
+      "length": 25.98832561861007,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 25.01223455798754,
+      "length": 25.91784321778015,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 25.120001827992382,
+      "length": 25.883648699507262,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 25.201126505999127,
+      "length": 25.849463033470897,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 25.282294960998115,
+      "length": 25.819913826910547,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 25.363207331989543,
+      "length": 25.800427850482485,
+      "source": "neural_proposal"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 25.446111261990154,
+      "length": 14.763790984899346,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 29.44662006899307,
+      "length": 14.686513330978926,
+      "source": "lkh"
+    },
+    {
+      "instance_id": 6,
+      "seconds": 32.26025004500116,
+      "length": 14.685741105627422,
+      "source": "lkh"
+    }
+  ],
+  "solvers": [
+    {
+      "instance_id": 1,
+      "name": "line_1",
+      "nodes": 30,
+      "budget_seconds": 1.2803908487874471,
+      "reserve_seconds": 0.08,
+      "device_requested": "cpu",
+      "neural": true,
+      "seed": 20261211,
+      "job": "3a1579aba68742c082052c36947cc3ef",
+      "objective": "sum of original-coordinate float64 Euclidean distances",
+      "integer_distance_scale": 7412707.974417517,
+      "per_tour_rounding_error_bound": 2.0235519936529923e-06,
+      "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+      "gpu_memory_fraction": 0.7,
+      "neural_mode": "both",
+      "wall_seconds": 1.2270533640112262,
+      "best_length": 4.7368850516087395,
+      "errors": [],
+      "native_launches": 1,
+      "native_edges_imported": 20,
+      "native_proposals_merged": 0,
+      "native_merge_improvements": 0,
+      "stopped_before_budget": true
+    },
+    {
+      "instance_id": 2,
+      "name": "line_2",
+      "nodes": 80,
+      "budget_seconds": 2.094223542055532,
+      "reserve_seconds": 0.10471117710277661,
+      "device_requested": "cpu",
+      "neural": true,
+      "seed": 20261212,
+      "job": "866a4f2382c643989620967672b62945",
+      "objective": "sum of original-coordinate float64 Euclidean distances",
+      "integer_distance_scale": 8895730.189568598,
+      "per_tour_rounding_error_bound": 4.496539255080511e-06,
+      "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+      "gpu_memory_fraction": 0.7,
+      "neural_mode": "both",
+      "wall_seconds": 2.015781070003868,
+      "best_length": 3.9668631615143473,
+      "errors": [],
+      "native_launches": 1,
+      "native_edges_imported": 55,
+      "native_proposals_merged": 0,
+      "native_merge_improvements": 0,
+      "stopped_before_budget": true
+    },
+    {
+      "instance_id": 3,
+      "name": "line_3",
+      "nodes": 200,
+      "budget_seconds": 3.319626424656579,
+      "reserve_seconds": 0.16598132123282897,
+      "device_requested": "cpu",
+      "neural": true,
+      "seed": 20261213,
+      "job": "866f3fbe24d4413a8f6379a98b8febbb",
+      "objective": "sum of original-coordinate float64 Euclidean distances",
+      "integer_distance_scale": 10267724.76834185,
+      "per_tour_rounding_error_bound": 9.73925599450492e-06,
+      "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+      "gpu_memory_fraction": 0.7,
+      "neural_mode": "both",
+      "wall_seconds": 3.235566055009258,
+      "best_length": 5.402426226683486,
+      "errors": [],
+      "native_launches": 1,
+      "native_edges_imported": 133,
+      "native_proposals_merged": 2,
+      "native_merge_improvements": 0,
+      "stopped_before_budget": true
+    },
+    {
+      "instance_id": 4,
+      "name": "line_4",
+      "nodes": 600,
+      "budget_seconds": 5.767144645371595,
+      "reserve_seconds": 0.2883572322685798,
+      "device_requested": "cpu",
+      "neural": true,
+      "seed": 20261214,
+      "job": "5d5e6cff5c6d4f45a313f371715b412d",
+      "objective": "sum of original-coordinate float64 Euclidean distances",
+      "integer_distance_scale": 7650526.059753548,
+      "per_tour_rounding_error_bound": 3.921298975480702e-05,
+      "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+      "gpu_memory_fraction": 0.7,
+      "neural_mode": "both",
+      "wall_seconds": 5.6830054960009875,
+      "best_length": 20.313485672506168,
+      "errors": [],
+      "native_launches": 1,
+      "native_edges_imported": 331,
+      "native_proposals_merged": 4,
+      "native_merge_improvements": 1,
+      "stopped_before_budget": true
+    },
+    {
+      "instance_id": 5,
+      "name": "line_5",
+      "nodes": 1500,
+      "budget_seconds": 9.153374735529564,
+      "reserve_seconds": 0.45766873677647824,
+      "device_requested": "cpu",
+      "neural": true,
+      "seed": 20261215,
+      "job": "f34c30e055fe4a3fa548e3640a8f7dee",
+      "objective": "sum of original-coordinate float64 Euclidean distances",
+      "integer_distance_scale": 7225264.624711302,
+      "per_tour_rounding_error_bound": 0.00010380242647928865,
+      "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+      "gpu_memory_fraction": 0.7,
+      "neural_mode": "both",
+      "wall_seconds": 9.046715463991859,
+      "best_length": 24.704224622549035,
+      "errors": [],
+      "native_launches": 1,
+      "native_edges_imported": 631,
+      "native_proposals_merged": 7,
+      "native_merge_improvements": 2,
+      "stopped_before_budget": true
+    },
+    {
+      "instance_id": 6,
+      "name": "line_6",
+      "nodes": 3000,
+      "budget_seconds": 13.04978319600632,
+      "reserve_seconds": 0.5,
+      "device_requested": "cpu",
+      "neural": true,
+      "seed": 20261216,
+      "job": "4505fac2e19341ba8b54cefd5b322af9",
+      "objective": "sum of original-coordinate float64 Euclidean distances",
+      "integer_distance_scale": 7877373.252339484,
+      "per_tour_rounding_error_bound": 0.00019041880484138774,
+      "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+      "gpu_memory_fraction": 0.7,
+      "neural_mode": "both",
+      "wall_seconds": 12.864473207999254,
+      "best_length": 14.685741105627422,
+      "errors": [],
+      "native_launches": 1,
+      "native_edges_imported": 1331,
+      "native_proposals_merged": 3,
+      "native_merge_improvements": 1,
+      "stopped_before_budget": true
+    }
+  ]
+}

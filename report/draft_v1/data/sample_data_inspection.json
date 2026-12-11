@@ -1,0 +1,76 @@
+{
+  "source_directory": "/home/lyx/Downloads/测试数据示例_6课题/发给学生的测试数据示例_6课题/课题6_TSP不限方法求解",
+  "files": {
+    "topic6_sample_with_answer.txt": {
+      "sha256": "c774486a3fdd5d63c151e134c28e025442d1d38b7469166990b83913eba813c4",
+      "bytes": 121016
+    },
+    "topic6_sample_output.txt": {
+      "sha256": "9585184ccb2d8480d1467af7dc4285a85b07451cab0ada0d754a774e3263d242",
+      "bytes": 23594
+    },
+    "README.md": {
+      "sha256": "dfd9c6af20ee2152d65c7e47b40c70b87f08dc2bf3c38a8d6b9d354b3caa0649",
+      "bytes": 2378
+    },
+    "topic6_sample_input.txt": {
+      "sha256": "46c9bd67c0fb5ddf4f0b5ad019e564a55e27d9938b60cb864d218f64a41d5064",
+      "bytes": 97380
+    },
+    "topic6_sample_output.jsonl": {
+      "sha256": "567630132ad7d954ec193193d7e40018356d4acc7ef7405225e312256c41a7c7",
+      "bytes": 29327
+    }
+  },
+  "instances": [
+    {
+      "instance_id": 1,
+      "nodes": 30,
+      "min_coordinate": 0.010138,
+      "max_coordinate": 0.989914,
+      "duplicate_coordinates": 0
+    },
+    {
+      "instance_id": 2,
+      "nodes": 80,
+      "min_coordinate": 0.009593,
+      "max_coordinate": 0.920062,
+      "duplicate_coordinates": 0
+    },
+    {
+      "instance_id": 3,
+      "nodes": 200,
+      "min_coordinate": 0.032937,
+      "max_coordinate": 0.968888,
+      "duplicate_coordinates": 0
+    },
+    {
+      "instance_id": 4,
+      "nodes": 600,
+      "min_coordinate": 0.035854,
+      "max_coordinate": 0.964869,
+      "duplicate_coordinates": 0
+    },
+    {
+      "instance_id": 5,
+      "nodes": 1500,
+      "min_coordinate": 0.010291,
+      "max_coordinate": 0.989803,
+      "duplicate_coordinates": 0
+    },
+    {
+      "instance_id": 6,
+      "nodes": 3000,
+      "min_coordinate": 0.031801,
+      "max_coordinate": 0.974503,
+      "duplicate_coordinates": 0
+    }
+  ],
+  "input_coordinates_match_reference_file": true,
+  "reference_not_used_for_solving": true,
+  "teacher_eval_script_in_supplied_directory": false,
+  "documented_time_budget": "600 seconds total for batch; all stages included",
+  "documented_formal_instance_count": 20,
+  "documented_output": "JSONL instance_id 1-based, tour closed 1-based; append+flush; best valid submitted route per instance",
+  "note": "Only input and explanatory README copied to portable project; reference routes remain outside solver package."
+}

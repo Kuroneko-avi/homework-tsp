@@ -1,0 +1,16 @@
+{
+  "checked_on": "2026-12-12",
+  "document_sha256": "2c9b32bb36e9185d2efc6ebc8729983488b78f3288292a64bfc718f9f74a88c1",
+  "rendered_pages": 27,
+  "page_review": "All 27 final pages visually reviewed; final hyperlink-only rebuild had 26 pixel-identical pages and page 17 was re-reviewed.",
+  "evidence_snapshots_hash_verified": 13,
+  "sample_result_table_rows_verified": 6,
+  "historical_gap_cells_verified": 8,
+  "native_footnotes": 12,
+  "native_equations": 2,
+  "figures": 6,
+  "tables": 5,
+  "source_hyperlinks": "Validated separate external link targets; no concatenated URLs.",
+  "new_training_or_performance_runs": false,
+  "target_windows_gpu_test": "Pending"
+}

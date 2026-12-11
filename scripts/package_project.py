@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def include(p):
  rel=p.relative_to(ROOT)
- return not any(x in ['.venv','build','__pycache__','.git','results'] for x in rel.parts) and p.name!='MANIFEST.json' and p.suffix not in ['.pyc','.o','.tmp']
+ return not any(x in ['.venv','.venv-report','build','__pycache__','.git','results'] for x in rel.parts) and p.name!='MANIFEST.json' and p.suffix not in ['.pyc','.o','.tmp']
 def main():
  files=sorted(p for p in ROOT.rglob('*') if p.is_file() and include(p))
  manifest={str(p.relative_to(ROOT)):{'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size} for p in files}
