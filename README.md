@@ -99,3 +99,15 @@ LKH 来自 c4v4/LKH3，学术和非商业用途限制及原作者权利声明保
 [Word 初稿](report/draft_v1/课题六课程报告_初稿_v1.docx)与[Markdown 正文](report/draft_v1/report.md)已整理，正文约1.13万汉字，含6张图、5张表、原生公式和12条脚注。内容覆盖相关论文、数据预处理、PPO训练、异步LKH集成、Windows迁移、已有实测与后续消融计划。
 
 图表由已保存实验记录生成。历史每实例600秒整数距离实验与正式整批600秒浮点评测单独说明；目标Windows GPU成绩、成员信息与贡献仍待补齐。[报告说明及重建方式](report/draft_v1/README.md)列出了图表来源和修改入口。
+
+## LKH-3 延长运行验证（2026-12-12）
+
+[完整对比报告](report/lkh_extended_20261212/report.md)已对照用户提供的RTX 5060截图：1500、3000点各两个种子、每次1800秒预算，其余四题每次600秒。Linux CPU纯LKH-3的六题最终长度与截图在六位小数上全部一致；四次大题长跑在600秒之后均无改善，两位小数成绩未变。实际搜索预留5秒退出，83条保存路线独立校验通过。该结果只说明当前配置在这些样例上没有额外时间收益，不是全局最优证明，也不能用于跨机器速度比较。初稿v1保留原版本，新增证据单列于本报告。
+
+复现实验（每个大题两次30分钟，`--workers`控制并发；不代表正式批处理入口）：
+
+```powershell
+python scripts/benchmark_lkh_extended.py --input examples/topic6_sample_input.txt --output results/lkh_extended_new --seconds 1800 --small-seconds 600 --workers 2
+```
+
+实验保存逐次改进的完整路线和时间。分析脚本`analyze_lkh_extended.py`按原始坐标重算长度；报告中的`analysis.json`、`evidence/`、截图及转录一并保存。本机使用`--cpus 4,6,8,10,0,2`将独立搜索绑定不同P核，仍共享缓存和整机功耗。

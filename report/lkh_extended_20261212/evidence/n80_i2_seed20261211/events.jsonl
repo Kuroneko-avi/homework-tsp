@@ -1,0 +1,4 @@
+{"seconds": 0.06379478200688027, "event": "improvement", "source": "morton_fallback", "length": 7.356088418166031, "incumbent_seq": 1}
+{"seconds": 0.06765533098950982, "event": "native_started", "pid": 111458}
+{"seconds": 0.11915979700279422, "event": "improvement", "source": "lkh", "length": 3.9668631615143473, "incumbent_seq": 2}
+{"seconds": 595.0013984380057, "event": "process_exit", "process": "native", "pid": 111458, "returncode": 0}

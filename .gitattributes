@@ -6,3 +6,5 @@
 *.zip binary
 *.docx binary
 bin/tsp_lkh binary
+# Preserve verbatim upstream experiment logs, including trailing blanks.
+report/lkh_extended_20261212/evidence/*/native.log -whitespace

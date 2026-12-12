@@ -1,0 +1,9 @@
+PARAMETER_FILE = solver.par
+PROBLEM_FILE = problem.tsp
+Successes/Runs = 0/100000 
+Cost.min = 178474837, Cost.avg = 178474837.00, Cost.max = 178474837
+Gap.min = 0.0000%, Gap.avg = 0.0000%, Gap.max = 0.0000%
+Trials.min = 36460, Trials.avg = 36460.0, Trials.max = 36460
+Time.min = 1794.52 sec., Time.avg = 1794.52 sec., Time.max = 1794.52 sec.
+Time.total = 1794.94 sec.
+

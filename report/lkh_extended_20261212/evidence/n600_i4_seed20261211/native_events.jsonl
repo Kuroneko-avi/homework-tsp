@@ -1,0 +1,5 @@
+{"event":"bridge_started","seq":0,"count":0,"trial":0,"run":0,"seconds":0.000016113}
+{"event":"lkh_trial","seq":1,"count":600,"trial":1,"run":1,"seconds":0.177443459}
+{"event":"lkh_trial","seq":2,"count":600,"trial":4,"run":1,"seconds":0.238162538}
+{"event":"lkh_trial","seq":3,"count":600,"trial":8,"run":1,"seconds":0.251112637}
+{"event":"lkh_trial","seq":4,"count":600,"trial":46,"run":1,"seconds":0.419758623}

@@ -1,0 +1,14 @@
+{"seconds": 0.05731736702728085, "event": "improvement", "source": "morton_fallback", "length": 48.6826241090607, "incumbent_seq": 1}
+{"seconds": 0.06663513102103025, "event": "native_started", "pid": 110994}
+{"seconds": 0.8011751160083804, "event": "improvement", "source": "lkh", "length": 24.775020311061564, "incumbent_seq": 2}
+{"seconds": 1.2371514450060204, "event": "improvement", "source": "lkh", "length": 24.761926043593448, "incumbent_seq": 3}
+{"seconds": 1.2937726480013225, "event": "improvement", "source": "lkh", "length": 24.740020342557056, "incumbent_seq": 4}
+{"seconds": 1.3755004740087315, "event": "improvement", "source": "lkh", "length": 24.737550796123983, "incumbent_seq": 5}
+{"seconds": 1.456250531016849, "event": "improvement", "source": "lkh", "length": 24.72707590573332, "incumbent_seq": 6}
+{"seconds": 1.6394978220050689, "event": "improvement", "source": "lkh", "length": 24.725390035006285, "incumbent_seq": 7}
+{"seconds": 1.6697350290196482, "event": "improvement", "source": "lkh", "length": 24.71204321661615, "incumbent_seq": 8}
+{"seconds": 1.752040923020104, "event": "improvement", "source": "lkh", "length": 24.711989031848187, "incumbent_seq": 9}
+{"seconds": 3.4910631220263895, "event": "improvement", "source": "lkh", "length": 24.70884210524348, "incumbent_seq": 10}
+{"seconds": 6.572089648019755, "event": "improvement", "source": "lkh", "length": 24.702347238656657, "incumbent_seq": 11}
+{"seconds": 588.5151226530143, "event": "improvement", "source": "lkh", "length": 24.701492149881826, "incumbent_seq": 12}
+{"seconds": 1795.0056035900197, "event": "process_exit", "process": "native", "pid": 110994, "returncode": 0}

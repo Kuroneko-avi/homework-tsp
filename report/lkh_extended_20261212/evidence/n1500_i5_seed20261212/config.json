@@ -1,0 +1,16 @@
+{
+  "name": "line_5",
+  "nodes": 1500,
+  "budget_seconds": 1800.0,
+  "reserve_seconds": 5.0,
+  "device_requested": "cpu",
+  "neural": false,
+  "seed": 20261212,
+  "job": "6d727fc2bda44eab91715735dd3acc90",
+  "objective": "sum of original-coordinate float64 Euclidean distances",
+  "integer_distance_scale": 7225264.624711302,
+  "per_tour_rounding_error_bound": 0.00010380242647928865,
+  "timing": "starts before input parsing/imports for first instance; all per-instance setup, CUDA initialization, search and output counted",
+  "gpu_memory_fraction": 0.7,
+  "neural_mode": "both"
+}

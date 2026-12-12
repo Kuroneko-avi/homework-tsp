@@ -1,0 +1,765 @@
+{
+  "status": "complete",
+  "experiment": {
+    "created_utc": "2026-12-12T15:10:22Z",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+    "base_commit": "c74d163791de96fef2add7e268e7b988a2a1568e",
+    "input": "/home/lyx/Documents/Codex/2026-10-27/new-chat/outputs/tsp_pk_portable/examples/topic6_sample_input.txt",
+    "input_sha256": "46c9bd67c0fb5ddf4f0b5ad019e564a55e27d9938b60cb864d218f64a41d5064",
+    "solver_sha256": "b7e46c515551d522fa9906f5695904ff5249bf1260811738879cbe186b0e0b58",
+    "method": "pure LKH-3; existing POPMUSIC=5, 5-opt, IPT, PRECISION=1 configuration; Morton cold start",
+    "objective": "original-coordinate Euclidean length, math.hypot and math.fsum",
+    "budget_scope": "per independent run, includes worker setup; no GPU; 5s exit reserve",
+    "parallelism_note": "Distinct logical CPUs on distinct P cores when specified; shared host power/cache. Not a target-machine timing comparison.",
+    "jobs": [
+      {
+        "instance_id": 6,
+        "nodes": 3000,
+        "seed": 20261211,
+        "seconds": 1800.0,
+        "name": "n3000_i6_seed20261211",
+        "status": "queued",
+        "cpu": 4
+      },
+      {
+        "instance_id": 6,
+        "nodes": 3000,
+        "seed": 20261212,
+        "seconds": 1800.0,
+        "name": "n3000_i6_seed20261212",
+        "status": "queued",
+        "cpu": 6
+      },
+      {
+        "instance_id": 5,
+        "nodes": 1500,
+        "seed": 20261211,
+        "seconds": 1800.0,
+        "name": "n1500_i5_seed20261211",
+        "status": "queued",
+        "cpu": 8
+      },
+      {
+        "instance_id": 5,
+        "nodes": 1500,
+        "seed": 20261212,
+        "seconds": 1800.0,
+        "name": "n1500_i5_seed20261212",
+        "status": "queued",
+        "cpu": 10
+      },
+      {
+        "instance_id": 4,
+        "nodes": 600,
+        "seed": 20261211,
+        "seconds": 600.0,
+        "name": "n600_i4_seed20261211",
+        "status": "queued",
+        "cpu": 0
+      },
+      {
+        "instance_id": 3,
+        "nodes": 200,
+        "seed": 20261211,
+        "seconds": 600.0,
+        "name": "n200_i3_seed20261211",
+        "status": "queued",
+        "cpu": 2
+      },
+      {
+        "instance_id": 2,
+        "nodes": 80,
+        "seed": 20261211,
+        "seconds": 600.0,
+        "name": "n80_i2_seed20261211",
+        "status": "queued",
+        "cpu": 0
+      },
+      {
+        "instance_id": 1,
+        "nodes": 30,
+        "seed": 20261211,
+        "seconds": 600.0,
+        "name": "n30_i1_seed20261211",
+        "status": "queued",
+        "cpu": 2
+      }
+    ]
+  },
+  "baseline": {
+    "source": "User-supplied RTX 5060 result screenshot; manually transcribed, not independently rerun",
+    "source_sha256": "6581d08aa95c0131fca185ffe2734cb1cd7eae67d423ab1760a9fee9769a0fa3",
+    "caption": "教师6题，各600秒",
+    "length_precision_decimals": 6,
+    "target_gpu": "NVIDIA GeForce RTX 5060 Laptop GPU, 8GB (provided by user)",
+    "timing_caveat": "Raw Windows logs and route permutations were not supplied. Timing start point, seeds and CPU configuration are unknown; no cross-machine speedup inferred.",
+    "results": [
+      {
+        "nodes": 30,
+        "reference_length_6dp": 4.736885,
+        "serial_cuda_length_6dp": 4.736885,
+        "parallel_cuda_length_6dp": 4.736885,
+        "serial_final_first_seen_seconds": 0.22,
+        "parallel_final_first_seen_seconds": 0.26
+      },
+      {
+        "nodes": 80,
+        "reference_length_6dp": 3.986866,
+        "serial_cuda_length_6dp": 3.966863,
+        "parallel_cuda_length_6dp": 3.966863,
+        "serial_final_first_seen_seconds": 22.23,
+        "parallel_final_first_seen_seconds": 0.26
+      },
+      {
+        "nodes": 200,
+        "reference_length_6dp": 5.423505,
+        "serial_cuda_length_6dp": 5.402426,
+        "parallel_cuda_length_6dp": 5.402426,
+        "serial_final_first_seen_seconds": 58.44,
+        "parallel_final_first_seen_seconds": 0.29
+      },
+      {
+        "nodes": 600,
+        "reference_length_6dp": 20.512705,
+        "serial_cuda_length_6dp": 20.313486,
+        "parallel_cuda_length_6dp": 20.313486,
+        "serial_final_first_seen_seconds": 115.92,
+        "parallel_final_first_seen_seconds": 0.5
+      },
+      {
+        "nodes": 1500,
+        "reference_length_6dp": 25.149361,
+        "serial_cuda_length_6dp": 24.701492,
+        "parallel_cuda_length_6dp": 24.701492,
+        "serial_final_first_seen_seconds": 221.71,
+        "parallel_final_first_seen_seconds": 11.5
+      },
+      {
+        "nodes": 3000,
+        "reference_length_6dp": 15.074787,
+        "serial_cuda_length_6dp": 14.670695,
+        "parallel_cuda_length_6dp": 14.670695,
+        "serial_final_first_seen_seconds": 427.21,
+        "parallel_final_first_seen_seconds": 152.28
+      }
+    ]
+  },
+  "runs": [
+    {
+      "instance_id": 6,
+      "nodes": 3000,
+      "seed": 20261211,
+      "seconds": 1800.0,
+      "name": "n3000_i6_seed20261211",
+      "status": "complete",
+      "cpu": 4,
+      "wall_seconds": 1795.0316778489796,
+      "checkpoints": {
+        "60": 14.675087241253982,
+        "300": 14.671168656978345,
+        "600": 14.670695278629884,
+        "1200": 14.670695278629884,
+        "1800": 14.670695278629884
+      },
+      "best_length": 14.670695278629884,
+      "best_first_seen_seconds": 461.60894804500276,
+      "screenshot_length_6dp": 14.670695,
+      "delta_vs_screenshot": 2.786298836099377e-07,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 25,
+      "trace": [
+        {
+          "seconds": 0.05788430699612945,
+          "length": 27.690328585468198,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 3.073400581983151,
+          "length": 14.74103812964577,
+          "source": "lkh"
+        },
+        {
+          "seconds": 21.52247539398377,
+          "length": 14.737070469850954,
+          "source": "lkh"
+        },
+        {
+          "seconds": 21.580378946993733,
+          "length": 14.733793634447023,
+          "source": "lkh"
+        },
+        {
+          "seconds": 23.57353470599628,
+          "length": 14.723847363842848,
+          "source": "lkh"
+        },
+        {
+          "seconds": 25.06056296400493,
+          "length": 14.688084726737456,
+          "source": "lkh"
+        },
+        {
+          "seconds": 26.7512264889956,
+          "length": 14.68733227681596,
+          "source": "lkh"
+        },
+        {
+          "seconds": 26.86150949599687,
+          "length": 14.687103576975522,
+          "source": "lkh"
+        },
+        {
+          "seconds": 27.639430456998525,
+          "length": 14.686512157705348,
+          "source": "lkh"
+        },
+        {
+          "seconds": 27.806121309986338,
+          "length": 14.685631590022929,
+          "source": "lkh"
+        },
+        {
+          "seconds": 28.92853453400312,
+          "length": 14.68307896844917,
+          "source": "lkh"
+        },
+        {
+          "seconds": 29.648361995001324,
+          "length": 14.682953929693214,
+          "source": "lkh"
+        },
+        {
+          "seconds": 31.619541214982746,
+          "length": 14.68209621512458,
+          "source": "lkh"
+        },
+        {
+          "seconds": 32.172391795989824,
+          "length": 14.681903734496665,
+          "source": "lkh"
+        },
+        {
+          "seconds": 34.11651093600085,
+          "length": 14.681394514741829,
+          "source": "lkh"
+        },
+        {
+          "seconds": 36.15783281598124,
+          "length": 14.681013220422166,
+          "source": "lkh"
+        },
+        {
+          "seconds": 37.46597514199675,
+          "length": 14.678577701979377,
+          "source": "lkh"
+        },
+        {
+          "seconds": 42.67423350698664,
+          "length": 14.677072625343058,
+          "source": "lkh"
+        },
+        {
+          "seconds": 55.8120956979983,
+          "length": 14.675087241253982,
+          "source": "lkh"
+        },
+        {
+          "seconds": 62.664153809979325,
+          "length": 14.674224481323652,
+          "source": "lkh"
+        },
+        {
+          "seconds": 66.05536008399213,
+          "length": 14.6731742861271,
+          "source": "lkh"
+        },
+        {
+          "seconds": 66.60823868997977,
+          "length": 14.67304631350389,
+          "source": "lkh"
+        },
+        {
+          "seconds": 68.78970828698948,
+          "length": 14.672691945888426,
+          "source": "lkh"
+        },
+        {
+          "seconds": 165.16454121598508,
+          "length": 14.671168656978345,
+          "source": "lkh"
+        },
+        {
+          "seconds": 461.60894804500276,
+          "length": 14.670695278629884,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    },
+    {
+      "instance_id": 6,
+      "nodes": 3000,
+      "seed": 20261212,
+      "seconds": 1800.0,
+      "name": "n3000_i6_seed20261212",
+      "status": "complete",
+      "cpu": 6,
+      "wall_seconds": 1795.2641425149923,
+      "checkpoints": {
+        "60": 14.672691945888426,
+        "300": 14.670695278629884,
+        "600": 14.670695278629884,
+        "1200": 14.670695278629884,
+        "1800": 14.670695278629884
+      },
+      "best_length": 14.670695278629884,
+      "best_first_seen_seconds": 299.0235290180135,
+      "screenshot_length_6dp": 14.670695,
+      "delta_vs_screenshot": 2.786298836099377e-07,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 23,
+      "trace": [
+        {
+          "seconds": 0.07236307900166139,
+          "length": 27.690328585468198,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 3.9468250880017877,
+          "length": 14.7555520890066,
+          "source": "lkh"
+        },
+        {
+          "seconds": 4.5134514160163235,
+          "length": 14.751192126011,
+          "source": "lkh"
+        },
+        {
+          "seconds": 4.602413853019243,
+          "length": 14.749573149969835,
+          "source": "lkh"
+        },
+        {
+          "seconds": 4.842026280995924,
+          "length": 14.744338036046228,
+          "source": "lkh"
+        },
+        {
+          "seconds": 9.702253330993699,
+          "length": 14.742073220095985,
+          "source": "lkh"
+        },
+        {
+          "seconds": 9.865023749996908,
+          "length": 14.740823879159567,
+          "source": "lkh"
+        },
+        {
+          "seconds": 11.458088949002558,
+          "length": 14.685614220172111,
+          "source": "lkh"
+        },
+        {
+          "seconds": 11.515462951007066,
+          "length": 14.685527077351296,
+          "source": "lkh"
+        },
+        {
+          "seconds": 12.014060540008359,
+          "length": 14.681725246434363,
+          "source": "lkh"
+        },
+        {
+          "seconds": 12.432127780019073,
+          "length": 14.681335734889482,
+          "source": "lkh"
+        },
+        {
+          "seconds": 12.820050017005997,
+          "length": 14.676874976628813,
+          "source": "lkh"
+        },
+        {
+          "seconds": 12.903764115995727,
+          "length": 14.676690245261902,
+          "source": "lkh"
+        },
+        {
+          "seconds": 13.039014833018882,
+          "length": 14.675319087251687,
+          "source": "lkh"
+        },
+        {
+          "seconds": 13.843290624005022,
+          "length": 14.674428979696627,
+          "source": "lkh"
+        },
+        {
+          "seconds": 14.74168952999753,
+          "length": 14.67410943461418,
+          "source": "lkh"
+        },
+        {
+          "seconds": 16.78363063800498,
+          "length": 14.673337209262677,
+          "source": "lkh"
+        },
+        {
+          "seconds": 19.24351954300073,
+          "length": 14.673212170506721,
+          "source": "lkh"
+        },
+        {
+          "seconds": 19.976694862998556,
+          "length": 14.672691945888426,
+          "source": "lkh"
+        },
+        {
+          "seconds": 88.67126272601308,
+          "length": 14.672627402277625,
+          "source": "lkh"
+        },
+        {
+          "seconds": 88.80586953100283,
+          "length": 14.671757204634176,
+          "source": "lkh"
+        },
+        {
+          "seconds": 90.90739345000475,
+          "length": 14.671168656978345,
+          "source": "lkh"
+        },
+        {
+          "seconds": 299.0235290180135,
+          "length": 14.670695278629884,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    },
+    {
+      "instance_id": 5,
+      "nodes": 1500,
+      "seed": 20261211,
+      "seconds": 1800.0,
+      "name": "n1500_i5_seed20261211",
+      "status": "complete",
+      "cpu": 8,
+      "wall_seconds": 1795.0056837750017,
+      "checkpoints": {
+        "60": 24.702347238656657,
+        "300": 24.702347238656657,
+        "600": 24.701492149881826,
+        "1200": 24.701492149881826,
+        "1800": 24.701492149881826
+      },
+      "best_length": 24.701492149881826,
+      "best_first_seen_seconds": 588.5140921940038,
+      "screenshot_length_6dp": 24.701492,
+      "delta_vs_screenshot": 1.4988182783781667e-07,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 12,
+      "trace": [
+        {
+          "seconds": 0.055599268001969904,
+          "length": 48.6826241090607,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 0.8001583850127645,
+          "length": 24.775020311061564,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.2360808280063793,
+          "length": 24.761926043593448,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.2927633840008639,
+          "length": 24.740020342557056,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.3743285800155718,
+          "length": 24.737550796123983,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.4552427860035095,
+          "length": 24.72707590573332,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.6381306140101515,
+          "length": 24.725390035006285,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.668722249014536,
+          "length": 24.71204321661615,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.7510593750048429,
+          "length": 24.711989031848187,
+          "source": "lkh"
+        },
+        {
+          "seconds": 3.490103028016165,
+          "length": 24.70884210524348,
+          "source": "lkh"
+        },
+        {
+          "seconds": 6.57116179401055,
+          "length": 24.702347238656657,
+          "source": "lkh"
+        },
+        {
+          "seconds": 588.5140921940038,
+          "length": 24.701492149881826,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    },
+    {
+      "instance_id": 5,
+      "nodes": 1500,
+      "seed": 20261212,
+      "seconds": 1800.0,
+      "name": "n1500_i5_seed20261212",
+      "status": "complete",
+      "cpu": 10,
+      "wall_seconds": 1795.0034878590086,
+      "checkpoints": {
+        "60": 24.702347238656657,
+        "300": 24.702347238656657,
+        "600": 24.701492149881826,
+        "1200": 24.701492149881826,
+        "1800": 24.701492149881826
+      },
+      "best_length": 24.701492149881826,
+      "best_first_seen_seconds": 333.14322703299695,
+      "screenshot_length_6dp": 24.701492,
+      "delta_vs_screenshot": 1.4988182783781667e-07,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 14,
+      "trace": [
+        {
+          "seconds": 0.05990094400476664,
+          "length": 48.6826241090607,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 0.8241176620067563,
+          "length": 24.8011680697782,
+          "source": "lkh"
+        },
+        {
+          "seconds": 0.9818350190180354,
+          "length": 24.78602263863628,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.1127515750122257,
+          "length": 24.76352869094956,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.246199453016743,
+          "length": 24.75830158013302,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.509087778016692,
+          "length": 24.74745334235756,
+          "source": "lkh"
+        },
+        {
+          "seconds": 1.5651304960192647,
+          "length": 24.743690709278223,
+          "source": "lkh"
+        },
+        {
+          "seconds": 2.456072793022031,
+          "length": 24.73400674616623,
+          "source": "lkh"
+        },
+        {
+          "seconds": 2.6917947430047207,
+          "length": 24.732985826491618,
+          "source": "lkh"
+        },
+        {
+          "seconds": 3.665086708002491,
+          "length": 24.732336782059097,
+          "source": "lkh"
+        },
+        {
+          "seconds": 3.7199790340091567,
+          "length": 24.730235158802664,
+          "source": "lkh"
+        },
+        {
+          "seconds": 3.928085417021066,
+          "length": 24.702401423424618,
+          "source": "lkh"
+        },
+        {
+          "seconds": 5.840900331997545,
+          "length": 24.702347238656657,
+          "source": "lkh"
+        },
+        {
+          "seconds": 333.14322703299695,
+          "length": 24.701492149881826,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    },
+    {
+      "instance_id": 4,
+      "nodes": 600,
+      "seed": 20261211,
+      "seconds": 600.0,
+      "name": "n600_i4_seed20261211",
+      "status": "complete",
+      "cpu": 0,
+      "wall_seconds": 595.0034920400067,
+      "checkpoints": {
+        "60": 20.313485672506168,
+        "300": 20.313485672506168,
+        "600": 20.313485672506168
+      },
+      "best_length": 20.313485672506168,
+      "best_first_seen_seconds": 0.3172792859841138,
+      "screenshot_length_6dp": 20.313486,
+      "delta_vs_screenshot": -3.274938329411725e-07,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 3,
+      "trace": [
+        {
+          "seconds": 0.05488605998107232,
+          "length": 37.478679218972,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 0.26142204998177476,
+          "length": 20.322050211341125,
+          "source": "lkh"
+        },
+        {
+          "seconds": 0.3172792859841138,
+          "length": 20.313485672506168,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    },
+    {
+      "instance_id": 3,
+      "nodes": 200,
+      "seed": 20261211,
+      "seconds": 600.0,
+      "name": "n200_i3_seed20261211",
+      "status": "complete",
+      "cpu": 2,
+      "wall_seconds": 595.003531475988,
+      "checkpoints": {
+        "60": 5.402426226683486,
+        "300": 5.402426226683486,
+        "600": 5.402426226683486
+      },
+      "best_length": 5.402426226683486,
+      "best_first_seen_seconds": 0.14348409700323828,
+      "screenshot_length_6dp": 5.402426,
+      "delta_vs_screenshot": 2.266834862041378e-07,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 2,
+      "trace": [
+        {
+          "seconds": 0.061565660987980664,
+          "length": 10.55360573914623,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 0.14348409700323828,
+          "length": 5.402426226683486,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    },
+    {
+      "instance_id": 2,
+      "nodes": 80,
+      "seed": 20261211,
+      "seconds": 600.0,
+      "name": "n80_i2_seed20261211",
+      "status": "complete",
+      "cpu": 0,
+      "wall_seconds": 595.0015035249817,
+      "checkpoints": {
+        "60": 3.9668631615143473,
+        "300": 3.9668631615143473,
+        "600": 3.9668631615143473
+      },
+      "best_length": 3.9668631615143473,
+      "best_first_seen_seconds": 0.1186138879857026,
+      "screenshot_length_6dp": 3.966863,
+      "delta_vs_screenshot": 1.6151434722999625e-07,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 2,
+      "trace": [
+        {
+          "seconds": 0.06338986998889595,
+          "length": 7.356088418166031,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 0.1186138879857026,
+          "length": 3.9668631615143473,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    },
+    {
+      "instance_id": 1,
+      "nodes": 30,
+      "seed": 20261211,
+      "seconds": 600.0,
+      "name": "n30_i1_seed20261211",
+      "status": "complete",
+      "cpu": 2,
+      "wall_seconds": 595.0035781619954,
+      "checkpoints": {
+        "60": 4.7368850516087395,
+        "300": 4.7368850516087395,
+        "600": 4.7368850516087395
+      },
+      "best_length": 4.7368850516087395,
+      "best_first_seen_seconds": 0.08837884999229573,
+      "screenshot_length_6dp": 4.736885,
+      "delta_vs_screenshot": 5.1608739504160894e-08,
+      "verdict": "matches_at_screenshot_precision",
+      "verified_routes": 2,
+      "trace": [
+        {
+          "seconds": 0.05819601801340468,
+          "length": 7.727419080317204,
+          "source": "morton_fallback"
+        },
+        {
+          "seconds": 0.08837884999229573,
+          "length": 4.7368850516087395,
+          "source": "lkh"
+        }
+      ],
+      "improvement_after_600": 0.0
+    }
+  ]
+}
